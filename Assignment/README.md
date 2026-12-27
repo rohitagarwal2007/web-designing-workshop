@@ -35,8 +35,3 @@ This repository contains 18 HTML5 assignments completed as part of the **Web Des
 | 16 | Select, Textarea and Buttons | Add a dropdown, a multi-line text box, and different button types. |
 | 17 | Form Attributes and Input Validation | Apply `method`, `action`, `required`, `pattern`, `min`, `max`, and length validation. |
 | 18 | Mini Project: Accessible Student Admission Page | Combine a semantic layout, a table, and a validated form in one page. |
-
-## How to Run Locally
-1. Clone this repository:
-   ```bash
-   git clone [https://github.com/Rohitagarwal2007/](https://github.com/Rohitagarwal2007/)<your-repo-name>.git
