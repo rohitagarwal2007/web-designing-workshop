@@ -1,6 +1,6 @@
 # Web Designing Workshop Assignment
 
-This repository contains 18 HTML5 assignments completed as part of the **Web Designing Workshop-1** lab at **ABES Engineering College, Ghaziabad**.
+This repository contains 18 HTML5 assignments completed as part of the **Web Designing Workshop** lab at **ABES Engineering College, Ghaziabad**.
 
 ## Student Details
 - **Name:** Rohit Agarwal
