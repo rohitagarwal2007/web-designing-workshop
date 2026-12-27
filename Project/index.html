@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon.in Clone - Online Shopping Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="navbar">
+            <!-- Logo -->
+            <a href="index.html" class="nav-logo border nav-link-reset">
+                <span class="logo-text">amazon<span class="logo-in">.in</span></span>
+            </a>
+
+            <!-- Address -->
+            <div class="nav-address border">
+                <p class="add-first">Deliver to</p>
+                <p class="add-second">📍 India</p>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="nav-search">
+                <select class="search-select">
+                    <option>All</option>
+                    <option>Electronics</option>
+                    <option>Fashion</option>
+                    <option>Books</option>
+                    <option>Home</option>
+                </select>
+                <input type="text" placeholder="Search Amazon.in" class="search-input">
+                <button class="search-icon">🔍</button>
+            </div>
+
+            <!-- Sign In Link -->
+            <a href="login.html" class="nav-signin border nav-link-reset">
+                <p class="nav-small">Hello, sign in</p>
+                <p class="nav-bold">Account & Lists</p>
+            </a>
+
+            <!-- Returns -->
+            <a href="cart.html" class="nav-return border nav-link-reset">
+                <p class="nav-small">Returns</p>
+                <p class="nav-bold">& Orders</p>
+            </a>
+
+            <!-- Cart Link -->
+            <a href="cart.html" class="nav-cart border nav-link-reset">
+                <span class="cart-icon">🛒</span>
+                <span class="nav-bold">Cart (2)</span>
+            </a>
+        </div>
+
+        <!-- Sub-Navbar -->
+        <div class="panel">
+            <div class="panel-all border">☰ All</div>
+            <div class="panel-ops">
+                <a href="#deals" class="border">Today's Deals</a>
+                <a href="#electronics" class="border">Electronics</a>
+                <a href="#fashion" class="border">Fashion</a>
+                <a href="#books" class="border">Books</a>
+                <a href="#fitness" class="border">Health & Fitness</a>
+                <a href="login.html" class="border">Sign In</a>
+                <a href="cart.html" class="border">My Cart</a>
+            </div>
+            <div class="panel-deals border">
+                Shop deals in Electronics
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>Great Indian Shopping Festival</h1>
+            <p>Up to 60% Off on Laptops, Smartphones, Fashion & Daily Essentials</p>
+            <a href="#deals" class="hero-btn">Explore Top Deals</a>
+        </div>
+        <div class="hero-msg">
+            <p>You are on amazon.in. You can also shop on Amazon India for millions of products with fast local delivery. <a href="cart.html">Go to Shopping Cart</a></p>
+        </div>
+    </section>
+
+    <!-- Product Cards Grid -->
+    <main class="shop-section" id="deals">
+        <div class="box" id="electronics">
+            <div class="box-content">
+                <h2>Laptops & Accessories</h2>
+                <div class="box-img img-laptop">💻</div>
+                <p class="price">Starting at <span>₹34,999</span></p>
+                <p class="rating">⭐⭐⭐⭐☆ (4.5)</p>
+                <a href="cart.html" class="shop-link">Add to Cart →</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <div class="box-content">
+                <h2>Smartphones & 5G</h2>
+                <div class="box-img img-phone">📱</div>
+                <p class="price">Starting at <span>₹12,499</span></p>
+                <p class="rating">⭐⭐⭐⭐⭐ (4.8)</p>
+                <a href="cart.html" class="shop-link">Add to Cart →</a>
+            </div>
+        </div>
+
+        <div class="box" id="fashion">
+            <div class="box-content">
+                <h2>Men's Casual Wear</h2>
+                <div class="box-img img-fashion">👕</div>
+                <p class="price">Starting at <span>₹499</span></p>
+                <p class="rating">⭐⭐⭐⭐☆ (4.2)</p>
+                <a href="cart.html" class="shop-link">Add to Cart →</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <div class="box-content">
+                <h2>Sneakers & Footwear</h2>
+                <div class="box-img img-shoes">👟</div>
+                <p class="price">Starting at <span>₹899</span></p>
+                <p class="rating">⭐⭐⭐⭐☆ (4.4)</p>
+                <a href="cart.html" class="shop-link">Add to Cart →</a>
+            </div>
+        </div>
+
+        <div class="box" id="fitness">
+            <div class="box-content">
+                <h2>Gym & Fitness Gear</h2>
+                <div class="box-img img-gym">🏋️</div>
+                <p class="price">Starting at <span>₹699</span></p>
+                <p class="rating">⭐⭐⭐⭐⭐ (4.7)</p>
+                <a href="cart.html" class="shop-link">Add to Cart →</a>
+            </div>
+        </div>
+
+        <div class="box" id="books">
+            <div class="box-content">
+                <h2>Bestselling Books</h2>
+                <div class="box-img img-books">📚</div>
+                <p class="price">Starting at <span>₹199</span></p>
+                <p class="rating">⭐⭐⭐⭐⭐ (4.9)</p>
+                <a href="cart.html" class="shop-link">Add to Cart →</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <div class="box-content">
+                <h2>Smartwatches & Audio</h2>
+                <div class="box-img img-watch">⌚</div>
+                <p class="price">Starting at <span>₹1,499</span></p>
+                <p class="rating">⭐⭐⭐⭐☆ (4.3)</p>
+                <a href="cart.html" class="shop-link">Add to Cart →</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <div class="box-content">
+                <h2>Home & Kitchen</h2>
+                <div class="box-img img-home">🏠</div>
+                <p class="price">Starting at <span>₹399</span></p>
+                <p class="rating">⭐⭐⭐⭐☆ (4.1)</p>
+                <a href="cart.html" class="shop-link">Add to Cart →</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Sign-In Recommendation Banner -->
+    <section class="signin-banner">
+        <p>See personalized recommendations</p>
+        <a href="login.html"><button class="signin-btn">Sign in</button></a>
+        <p class="new-customer">New customer? <a href="login.html">Start here.</a></p>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <a href="#top" class="foot-panel1">Back to top</a>
+
+        <div class="foot-panel2">
+            <ul>
+                <p>Get to Know Us</p>
+                <li><a href="#top">About Amazon</a></li>
+                <li><a href="#top">Careers</a></li>
+                <li><a href="#top">Press Releases</a></li>
+                <li><a href="#top">Amazon Science</a></li>
+            </ul>
+            <ul>
+                <p>Connect with Us</p>
+                <li><a href="#top">Facebook</a></li>
+                <li><a href="#top">Twitter</a></li>
+                <li><a href="#top">Instagram</a></li>
+            </ul>
+            <ul>
+                <p>Make Money with Us</p>
+                <li><a href="#top">Sell on Amazon</a></li>
+                <li><a href="#top">Protect and Build Your Brand</a></li>
+                <li><a href="#top">Become an Affiliate</a></li>
+                <li><a href="#top">Advertise Your Products</a></li>
+            </ul>
+            <ul>
+                <p>Let Us Help You</p>
+                <li><a href="login.html">Your Account</a></li>
+                <li><a href="cart.html">Your Cart</a></li>
+                <li><a href="#top">100% Purchase Protection</a></li>
+                <li><a href="#top">Help</a></li>
+            </ul>
+        </div>
+
+        <div class="foot-panel3">
+            <span class="logo-text">amazon<span class="logo-in">.in</span></span>
+        </div>
+
+        <div class="foot-panel4">
+            <div class="pages">
+                <a href="#top">Conditions of Use & Sale</a>
+                <a href="#top">Privacy Notice</a>
+                <a href="#top">Interest-Based Ads</a>
+            </div>
+            <div class="copyright">
+                © 1996-2026, Amazon.com, Inc. or its affiliates (Student HTML/CSS Project)
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon.in Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="navbar">
+            <a href="index.html" class="nav-logo border nav-link-reset">
+                <span class="logo-text">amazon<span class="logo-in">.in</span></span>
+            </a>
+
+            <div class="nav-address border">
+                <p class="add-first">Deliver to</p>
+                <p class="add-second">📍 India</p>
+            </div>
+
+            <div class="nav-search">
+                <select class="search-select">
+                    <option>All</option>
+                    <option>Electronics</option>
+                    <option>Fashion</option>
+                </select>
+                <input type="text" placeholder="Search Amazon.in" class="search-input">
+                <button class="search-icon">🔍</button>
+            </div>
+
+            <a href="login.html" class="nav-signin border nav-link-reset">
+                <p class="nav-small">Hello, sign in</p>
+                <p class="nav-bold">Account & Lists</p>
+            </a>
+
+            <a href="index.html" class="nav-cart border nav-link-reset">
+                <span class="nav-bold">← Continue Shopping</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Cart Container -->
+    <div class="cart-container">
+        <!-- Left Side: Items -->
+        <div class="cart-items-box">
+            <div class="cart-header">
+                <h1>Shopping Cart</h1>
+                <span>Price</span>
+            </div>
+
+            <!-- Item 1 -->
+            <div class="cart-item">
+                <div class="cart-item-img img-laptop">💻</div>
+                <div class="cart-item-details">
+                    <h3>HP Victus Gaming Laptop, 13th Gen Intel Core i5, 16GB RAM, 512GB SSD</h3>
+                    <p class="in-stock">In stock</p>
+                    <p class="free-delivery">Eligible for FREE Shipping</p>
+                    <div class="cart-actions">
+                        <span>Qty: 1</span> | <a href="index.html">Delete</a> | <a href="index.html">Save for later</a>
+                    </div>
+                </div>
+                <div class="cart-item-price">₹58,990</div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="cart-item">
+                <div class="cart-item-img img-shoes">👟</div>
+                <div class="cart-item-details">
+                    <h3>Men's Classic White Retro Sneakers - Lightweight Casual Shoes</h3>
+                    <p class="in-stock">In stock</p>
+                    <p class="free-delivery">Eligible for FREE Shipping</p>
+                    <div class="cart-actions">
+                        <span>Qty: 1</span> | <a href="index.html">Delete</a> | <a href="index.html">Save for later</a>
+                    </div>
+                </div>
+                <div class="cart-item-price">₹1,299</div>
+            </div>
+
+            <div class="cart-subtotal-bottom">
+                Subtotal (2 items): <strong>₹60,289</strong>
+            </div>
+        </div>
+
+        <!-- Right Side: Checkout Box -->
+        <div class="cart-checkout-box">
+            <p class="free-order-msg">✅ Your order is eligible for FREE Delivery.</p>
+            <p class="checkout-subtotal">Subtotal (2 items): <strong>₹60,289</strong></p>
+            <label class="gift-check"><input type="checkbox"> This order contains a gift</label>
+            <a href="login.html"><button class="checkout-btn">Proceed to Buy</button></a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <a href="index.html" class="foot-panel1">Back to Home</a>
+        <div class="foot-panel4">
+            <div class="copyright">
+                © 1996-2026, Amazon.com, Inc. or its affiliates (Student HTML/CSS Project)
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
